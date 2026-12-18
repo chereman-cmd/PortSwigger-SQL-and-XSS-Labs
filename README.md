@@ -49,8 +49,9 @@ I found that the product category filter was vulnerable to SQL Injection. The ap
 
 
 Evidence:
+![Lab 1 - Before](Screenshots/lab1.png)
 
-
+![Lab 1 - Solved](Screenshots/lab1solved.png)
 
 ### Lab 2: Stored XSS into Anchor `href` Attribute with Double Quotes HTML-Encoded
 
@@ -74,7 +75,11 @@ I found that the website was vulnerable to Stored XSS because it did not properl
 
 Evidence:
 
+### Screenshots
 
+![Lab 2](Screenshots/lab2done.png)
+
+![Lab 2 - Solved](Screenshots/lab2solved.png)
 
 ### Lab 3: Reflected XSS in a JavaScript String with Angle Brackets HTML-Encoded
 Objective: To execute JavaScript by breaking out of a JavaScript string in the search query tracking functionality.
@@ -94,8 +99,11 @@ The application reflected the search input inside a JavaScript string without pr
 
 Evidence:
 
+### Screenshots
 
+![Lab 3](Screenshots/lab3.png)
 
+![Lab 3 - Solved](Screenshots/lab3solved.png)
 
 
 ## 6. Conclusion
